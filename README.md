@@ -1,6 +1,10 @@
-[![Deploy with Zenith](https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg)](https://zenith.hosting/host/event-scout)
+> **Superseded:** This repository has been succeeded by [PhotoScout](https://github.com/24th-Frame-Media/photoscout). Active development, issues, and updates now live there, and this repo is kept for archival reference only.
+
+
 
 # Event Scout
+
+[![Deploy with Zenith](https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg)](https://zenith.hosting/host/event-scout)
 
 Aggregates upcoming local events from several sources into one list, scored and
 filtered for photography scouting. Everything runs on your machine; API keys and
